@@ -38,7 +38,7 @@
   "devDependencies": {
     "@parcel/config-webextension": "^2.16.3",
     "@sindresorhus/tsconfig": "^9.0.0",
-    "@types/chrome": "^0.3.7",
+    "@types/chrome": "^0.3.9",
     "@types/tape": "^5.8.1",
     "buffer": "^6.0.3",
     "eslint": "^8.57.0",
